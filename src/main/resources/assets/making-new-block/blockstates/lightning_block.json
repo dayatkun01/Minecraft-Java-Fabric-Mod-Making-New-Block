@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,half=lower": { "model": "making-new-block:block/lightning_block_down" },
+    "facing=east,half=lower": { "model": "making-new-block:block/lightning_block_down", "y":  90},
+    "facing=south,half=lower": { "model": "making-new-block:block/lightning_block_down", "y":  180},
+    "facing=west,half=lower": { "model": "making-new-block:block/lightning_block_down", "y":  270},
+    "facing=north,half=upper": { "model": "making-new-block:block/lightning_block_up" },
+    "facing=east,half=upper": { "model": "making-new-block:block/lightning_block_up", "y":  90},
+    "facing=south,half=upper": { "model": "making-new-block:block/lightning_block_up", "y":  180},
+    "facing=west,half=upper": { "model": "making-new-block:block/lightning_block_up", "y":  270}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "making-new-block:block/lightning_block"
+  }
+}
